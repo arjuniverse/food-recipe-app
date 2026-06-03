@@ -2,7 +2,7 @@
 
 **KhaanaKhazana** is a modern food recipe management application that helps users discover, save, organize, and share delicious recipes from around the world. The platform is designed for food lovers, home cooks, and culinary enthusiasts who want an easy way to explore recipes, manage ingredients, and plan meals.
 
-
+Whether you're looking for traditional Indian dishes, quick snacks, healthy meals, desserts, or international cuisine, KhaanaKhazana provides a simple and enjoyable cooking experience.
 
 ---
 
